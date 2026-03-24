@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dauda-aisha.vercel.app/sitemap.xml
